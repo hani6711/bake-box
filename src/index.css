@@ -366,3 +366,197 @@ header nav a:hover {
     gap: 15px;
   }
 }
+/* Task 5 - Bake Box V4 buttons */
+
+.product-card button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  margin: 5px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.like-button {
+  background: #fff0f2;
+  color: #a51d42;
+  font-size: 20px !important;
+  padding: 4px 9px !important;
+}
+
+.quantity-controls button {
+  background: #6b1932;
+  color: white;
+  font-weight: bold;
+  min-width: 32px;
+}
+
+.stock-button {
+  background: #6b1932;
+  color: white;
+}
+
+.details-button {
+  background: #ffd6a5;
+  color: #6b1932;
+}
+
+.product-card button:hover {
+  opacity: 0.8;
+  transform: translateY(-1px);
+}
+
+.product-card p {
+  line-height: 1.5;
+}
+
+/* Task 7 - Product Search */
+
+.product-search {
+  display: block;
+  width: 60%;
+  max-width: 400px;
+  margin: 25px auto 10px;
+  padding: 12px 15px;
+  border: 2px solid #6b1932;
+  border-radius: 25px;
+  font-size: 15px;
+  outline: none;
+}
+
+.product-search:focus {
+  box-shadow: 0 0 5px rgba(107, 25, 50, 0.3);
+}
+
+.product-count {
+  color: #777;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.no-products {
+  text-align: center;
+  color: #6b1932;
+  font-weight: bold;
+  padding: 30px;
+  width: 100%;
+}
+
+/* ==============================
+   CART SUMMARY - BAKE BOX V4
+============================== */
+
+.cart-summary {
+  width: 86%;
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.cart-summary h2 {
+  color: #6b1932;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px 20px;
+  background: #fff8f2;
+  border: 1px solid #f0e2dc;
+  border-radius: 12px;
+}
+
+.cart-item p {
+  margin: 0;
+  color: #444;
+  font-size: 15px;
+}
+
+.cart-item p:nth-child(2) {
+  color: #6b1932;
+  font-weight: bold;
+}
+
+.cart-item button {
+  background: #8b2946;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-item button:hover {
+  background: #541329;
+}
+
+.cart-summary hr {
+  border: none;
+  border-top: 1px solid #eadbd5;
+  margin: 25px 0;
+}
+
+.cart-summary > p {
+  color: #555;
+  font-size: 16px;
+  margin: 12px 0;
+}
+
+.cart-summary h3 {
+  color: #6b1932;
+  font-size: 23px;
+  margin: 20px 0;
+}
+
+.cart-summary > button {
+  background: #6b1932;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 9px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-summary > button:hover {
+  background: #4e1024;
+  transform: translateY(-2px);
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+  .cart-summary {
+    width: 90%;
+    padding: 20px 15px;
+  }
+
+  .cart-item {
+    flex-wrap: wrap;
+    padding: 12px;
+  }
+
+  .cart-summary h2 {
+    font-size: 23px;
+  }
+}
+
+
+

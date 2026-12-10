@@ -1,4 +1,5 @@
 
+import EffectLab from "./practice/EffectLab";
 import { useState } from "react";
 
 import ShopHeader from "./components/layout/ShopHeader";
@@ -50,8 +51,12 @@ function App() {
       <Reviews />
 
       <Footer />
+
+      {/* Lab 12 Task 1 */}
+      <EffectLab />
     </>
   );
 }
 
 export default App;
+

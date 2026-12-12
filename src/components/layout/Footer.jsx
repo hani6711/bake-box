@@ -1,3 +1,4 @@
+
 import ContactInfo from "./ContactInfo";
 import StallInfo from "./StallInfo";
 
@@ -9,9 +10,7 @@ function Footer() {
         <StallInfo />
       </div>
 
-      <p className="copyright">
-        © 2026 Noor's Bake Box
-      </p>
+      <p>© 2026 Noor's Bake Box</p>
     </footer>
   );
 }

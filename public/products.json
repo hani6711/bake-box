@@ -1,0 +1,43 @@
+
+[
+  {
+    "id": 1,
+    "name": "Brownies",
+    "description": "Delicious chocolate brownies.",
+    "price": 450,
+    "inStock": true,
+    "left": 12
+  },
+  {
+    "id": 2,
+    "name": "Nankhatai",
+    "description": "Fresh homemade nankhatai.",
+    "price": 350,
+    "inStock": true,
+    "left": 8
+  },
+  {
+    "id": 3,
+    "name": "Cinnamon Rolls",
+    "description": "Soft and sweet cinnamon rolls.",
+    "price": 500,
+    "inStock": false,
+    "left": 0
+  },
+  {
+    "id": 4,
+    "name": "Cupcakes",
+    "description": "Freshly baked cupcakes.",
+    "price": 400,
+    "inStock": true,
+    "left": 2
+  },
+  {
+    "id": 5,
+    "name": "Cookies",
+    "description": "Crunchy homemade cookies.",
+    "price": 300,
+    "inStock": true,
+    "left": 20
+  }
+]
